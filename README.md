@@ -10,7 +10,7 @@ tp-demo (3lvl-parent branch)
 ```
 
 - Coordinates: `com.example:tp-demo-parent:1.0.0`
-- Extends [`tp-demo-grandparent`](https://github.com/jaimegag/tp-demo-grandparent), which sets `java.version` and `spring-boot.version`
+- Extends [`tp-demo-grandparent`](https://github.com/jaimegag/tp-demo-grandparent), which sets `java.version` and `spring-boot.version` and adds `spring-boot-starter-validation`
 - Child projects inherit `spring-boot-starter-actuator`
 
 ## Install
